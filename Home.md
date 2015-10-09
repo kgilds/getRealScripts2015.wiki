@@ -4,4 +4,7 @@ Welcome to the Get REAL! program  wiki!
 
 ## Data Collection
 
+## Issues:
+https://github.com/kgilds/getRealScripts2015/issues
+
 
