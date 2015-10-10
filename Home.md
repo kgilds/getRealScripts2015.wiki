@@ -6,7 +6,7 @@ Welcome to the Get REAL! program  wiki!
 https://github.com/kgilds/getRealScripts2015/milestones
 
 ## Data Collection
-
+https://github.com/kgilds/getRealScripts2015/wiki/Data-Collection
 
 
 ## Issues:
