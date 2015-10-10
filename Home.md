@@ -2,10 +2,10 @@ Welcome to the Get REAL! program  wiki!
 
 # Table of Contents
 
-## Milestones
+## Milestones:
 https://github.com/kgilds/getRealScripts2015/milestones
 
-## Data Collection
+## Data Collection:
 https://github.com/kgilds/getRealScripts2015/wiki/Data-Collection
 
 
