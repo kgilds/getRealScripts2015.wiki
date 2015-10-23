@@ -15,6 +15,9 @@ Milestone Dates for Surveys
 
 ## Academic Data
 
+### Quarter 1
+http://girlscoutsusa.qualtrics.com/SE/?SID=SV_aaeNrsfJ2hEYirj
+
 ### Quarter 2
 http://girlscoutsusa.qualtrics.com/SE/?SID=SV_e8Jnj79iSQmCjkh
 
