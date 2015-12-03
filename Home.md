@@ -4,6 +4,8 @@ Welcome to the Get REAL! program  wiki!
 
 ## Readme:
 
+[Readme File](https://github.com/kgilds/getRealScripts2015/blob/master/README.md)
+
 ## Milestones:
 https://github.com/kgilds/getRealScripts2015/milestones
 
