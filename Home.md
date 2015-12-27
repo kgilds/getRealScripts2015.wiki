@@ -14,8 +14,9 @@ https://github.com/kgilds/getRealScripts2015/issues
 
 
 ## CodebooK:
+https://github.com/kgilds/getRealScripts2015/blob/master/Administrative/Codebook%20Get%20REAL%202015-2016.Rmd
 
-
+master/Administrative/Codebook%20Get%20REAL%202015-2016.Rmd)
 ## Data Collection:
 https://github.com/kgilds/getRealScripts2015/wiki/Data-Collection
 
